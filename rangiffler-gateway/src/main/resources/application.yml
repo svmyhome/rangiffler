@@ -1,5 +1,5 @@
 server:
-  port: 8080
+  port: 8081
 
 spring:
   application:
@@ -24,6 +24,7 @@ spring:
       idle-timeout: 10000
       max-lifetime: 1000
       auto-commit: true
+#      schemas: rangiffler-gateway
     username: root
     password: secret
   flyway:
