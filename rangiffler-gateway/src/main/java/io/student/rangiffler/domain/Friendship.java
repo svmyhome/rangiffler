@@ -1,4 +1,12 @@
 package io.student.rangiffler.domain;
 
-public record Friendship() {
+import java.util.Date;
+
+public record Friendship(
+        String requestedId,
+        String addresseeId,
+        Date cretedDate,
+        String status
+) {
+
 }

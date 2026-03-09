@@ -4,6 +4,7 @@ import io.student.rangiffler.data.CountryRepository;
 import io.student.rangiffler.data.UserRepository;
 import io.student.rangiffler.domain.Country;
 import io.student.rangiffler.domain.Feed;
+import io.student.rangiffler.domain.FriendshipInput;
 import io.student.rangiffler.domain.Photo;
 import io.student.rangiffler.domain.User;
 import java.util.List;
@@ -26,7 +27,9 @@ public class DbGatewayService implements GatewayService {
 
     @Override
     public List<Country> countries() {
-        return List.of();
+        return List.of(
+                new Country("RU", "RUSSIA", "RU")
+        );
     }
 
     @Override
@@ -60,7 +63,7 @@ public class DbGatewayService implements GatewayService {
     }
 
     @Override
-    public User friendship() {
+    public User friendship(FriendshipInput friendshipInput) {
         return null;
     }
 }

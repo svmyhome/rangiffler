@@ -2,6 +2,8 @@ package io.student.rangiffler.service;
 
 import io.student.rangiffler.domain.Country;
 import io.student.rangiffler.domain.Feed;
+import io.student.rangiffler.domain.Friendship;
+import io.student.rangiffler.domain.FriendshipInput;
 import io.student.rangiffler.domain.Photo;
 import io.student.rangiffler.domain.User;
 import java.util.List;
@@ -24,5 +26,5 @@ public interface GatewayService {
 
     Boolean deletePhoto(String id);
 
-    User friendship();
+    User friendship(FriendshipInput input);
 }
